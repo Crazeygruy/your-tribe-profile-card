@@ -146,7 +146,7 @@ img {
   position: relative;
   top: 2rem;
   
-  width: 20em;
+  width: 15em;
   height: 220px;
   
   border: 5px solid #473838;
@@ -184,8 +184,8 @@ dl {
   color:#030711;
 
   dt {
-    margin-top: .25rem;
-    padding-top: .25rem;
+    margin-top: .35rem;
+    padding-top: .35rem;
     
     border-top: 1px solid rgb(0 0 0 / 0.3);
     font-weight: bold;
@@ -231,7 +231,7 @@ p {
 article > p {
   width: 100%;
   margin-top: 0;
-  padding: 3rem 2rem;
+  padding: 3rem 3rem;
   
   background: rgb(255 255 255 / 0.5);
   border-radius: 0 0 1rem 1rem;
